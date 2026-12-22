@@ -1,0 +1,75 @@
+name: Kurulum ve sesli oda deneyimi
+description: Discord’un açılışını ve sesli odaya katılma sonucunu ayrı ayrı bildirin.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Bu kayıt GitHub kullanıcı adınızla herkese açık olarak yayımlanır.**
+        Kişisel bilgi, hesap adı, parola, IP adresi, kurulum kodu, anahtar, ekran görüntüsü veya günlük dosyası eklemeyin.
+        Güvenlik sorunları için [özel bildirim yolunu](https://github.com/gokhanemreozcetin/WireVira/blob/main/SECURITY.md) kullanın.
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Hangi Windows sürümünü kullanıyorsunuz?
+      options:
+        - Windows 10
+        - Windows 11
+        - Diğer
+        - Bilmiyorum
+    validations:
+      required: true
+  - type: input
+    id: wirevira
+    attributes:
+      label: WireVira sürümü (isteğe bağlı)
+      placeholder: "1.0.16"
+  - type: dropdown
+    id: desktop
+    attributes:
+      label: Discord masaüstü uygulaması açıldı mı?
+      options:
+        - Açıldı
+        - Açılmadı
+        - Kurulumu tamamlayamadım
+        - Denemedim
+    validations:
+      required: true
+  - type: dropdown
+    id: voice
+    attributes:
+      label: Sesli odaya katılabildiniz mi?
+      options:
+        - Katıldım ve ses çalıştı
+        - Katıldım ama ses sorunu yaşadım
+        - Bağlanıyor aşamasında kaldı
+        - Başka bir nedenle katılamadım
+        - Denemedim
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Deneyiminiz veya öneriniz (isteğe bağlı)
+      description: Yaşadığınız sorunu ve denediğiniz adımları kısaca anlatabilirsiniz.
+      placeholder: Uyumluluğu dene seçeneğini kullandıktan sonra odaya tekrar katılabildim.
+  - type: dropdown
+    id: discovery
+    attributes:
+      label: WireVira’yı ilk nereden duydunuz? (isteğe bağlı)
+      description: Bu alanı boş bırakabilirsiniz. Yanıtınız da herkese açık olur.
+      options:
+        - YouTube
+        - Instagram
+        - LinkedIn
+        - Reddit
+        - Technopat
+        - Techolay
+        - DonanımHaber
+        - TeknoSeyir
+        - Tamindir
+        - GitHub
+        - Arama motoru
+        - Arkadaş tavsiyesi
+        - Diğer
+    validations:
+      required: false
